@@ -1,1 +1,5 @@
-
+# Assignment 13: The Budget Reduction Memo
+### Description:
+This was the last assignment I completed outside of my Final, and correlates to the Lab which had me build a cost model in terms of budgeting. In this assignment I had to create a memo addressing a decision maker on their quality assurance budget being halved. I had to cover the risks, and an alternative reduction that retains the most value out of a curation program while still lowering the budget. Finishing it with a statement from the decision maker on the decision they needed to make, and by a specific time.
+### Reflection:
+This assignment taught me that there can be both ups and downs when it comes to budgeting, outside of saving costs. The program I chose was related to retail customer churn, and by sacrificing the low-risk/low-value customers I was able to keep the high value/high risk customers on the retention list. By halving the attention on low risk customers, I was able to maximize the benefits of the program and end up culling irrelevant data in the process, which could arguably improve the program's accuracy compared to when it had a higher budget. Sometimes I need to consider that things may be often "overbudgeted" outside of just high-cost programs, mid-cost programs may have tons of little cuts that can be made before heavy cuts have to be made to one specific program. 
