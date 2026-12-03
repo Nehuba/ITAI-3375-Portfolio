@@ -1,1 +1,5 @@
-
+# Lab 01: Profile the Job Market You Are Entering
+### Description
+This Lab had me examine multiple different industries to gain a better understanding of the type of job market I'd be entering within data curation. I was tasked with creating a profile of five different job postings from different industries in relation to data curation. The profile recorded different aspects of the job, and what it requires as well as picking out the top skills necessary. I also had to identify which of the skills were, and weren't covered for this course.
+### Reflection
+This lab exposed me to many different industries and their requirements, broadening my view of what it would take to thrive in data curation. It definitely made me realize that this course only covered half of the expected skills in these industries. However, this isn't necessarily a downside as many of the skills I learned either in previous years or through personal development. I don't think I'd change anything in regards to this assignment, as it was in a weird point in the semester and I feel like I still learned all I could from it. 
