@@ -1,1 +1,5 @@
-
+# Lab 02: Assess a Public Dataset as a Business Asset
+### Description:
+This Lab expands on the FAIR concepts from Assignment 2, where I had to apply the values to a public dataset instead of a restricted one. I evaluated the dataset against the four principles (Findable, Accessible, Interoperable, Reusable) and identified who the target audience is, and what they'd gain from it. I also had to describe the "shelf life" of the dataset, or how long it would last and the type of maintenance it would need to stay up to date. 
+### Reflection:
+I feel pretty confident in this lab, as it generally just reinforced my knowledge of the FAIR concepts I gained from Assignment 2 but in a much easier way due to the dataset being public. It gave me a better idea of why data exists, most data is collected for a reason and has a target audience, or a group of people that would benefit greatly from it. I also learned about just how different old data can be, depending on the type of dataset there could be a ton of maintenance required to constantly keep it up to date compared to another which may remain static and doesn't need any updates. 
