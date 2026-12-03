@@ -1,1 +1,5 @@
-
+# Midterm Project: Curation Plan and Pilot
+### Description:
+My Midterm acted as preparation for the final, requiring me to make a semi-working pipeline structure and presentation for what I accomplished. In this project I had to create a full planning document outlining the scope of the pilot, a fully functional pilot that does a curation task on real data, and a small presentation covering what I built, and what surprised me from the project.
+### Reflection:
+This was definitely the best experience for actually working on data curation yet in comparison to all the other previous assignments. Although it wasn't anything I didn't do before, I felt better prepared for how to frame issues, make an informed decision on which dataset to select, how that dataset would be maintained, and generally how to better audit it's quality and governance. I don't believe there's anything obvious I'd want to change on this project, as I had already better understood the limitations on the types of data I could personally understand.
