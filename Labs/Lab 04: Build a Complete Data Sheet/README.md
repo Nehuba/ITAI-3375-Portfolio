@@ -1,1 +1,5 @@
-
+# Lab 04: Build a Complete Data Sheet
+### Description:
+This lab had me create a completed data sheet using a template from an industry of my choosing. The template has much of the instruction included in it, but as a summary had me cover Motivation, Composition, Collection, Processing, Uses, and Distribution/Maintenance. I then also had to include two tasks the dataset would not be suitable for, and downstream guidance a first time user would read.
+### Reflection:
+This lab reinforced my knowledge on "why" different datasets exist and what they take to maintain. This wasn't too different from the scope of other assignments in these modules but the main trend this Lab started was speaking in "non-technical" terms. Similar to the issues I had on the autonomous driving labs I made, it's sometimes very confusing to understand certain terminology for others and this taught me how to better explain things in simplistic terms. As long as something works, and is generally understood the exact internal specifics don't always need to be obvious.
