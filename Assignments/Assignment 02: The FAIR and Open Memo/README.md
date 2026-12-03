@@ -1,1 +1,5 @@
-
+# Assignment 02: The FAIR and Open Memo
+### Description:
+This assignment was focused on what makes data F.A.I.R, which means Findable, Accessible, Interoperable, and Reusable. I was tasked with finding a restricted dataset, meaning it's not publicly available and create a memo off of it explaining how it met the FAIR values, even without direct access to it.
+### Reflection:
+This assignment was definitely difficult to me, as I had no idea how to read a dataset without having access to it. I realized however, that just because a dataset is restricted doesn't mean the information it gives is useless. The dataset I picked was still findable through a search, I was able to find methods for who could access it, there was still some documentations on the shape of their data, and the terms it could be used under. Even without the direct medical data, I still got a good idea of what data to expect inside of it which is a good frame of reference if I'm ever searching and need a restricted dataset to use in future projects.
