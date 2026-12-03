@@ -1,1 +1,5 @@
-
+# Assignment 03: License Detective
+### Description:
+This assignment had me find a random public dataset that is missing a clear license, or has one that is contradictory to itself. I then had to document a trail to try and find what the dataset could actually be used for, stating what I could and couldn't find. The last part of the assignment required me to answer a scenario for if a manager asked me to use and ship out something built on the dataset the next day.
+### Reflection:
+I believe this assignment had me thinking in a much more practical sense, as I just assumed if a dataset didn't have a clear license then it should never be used at all. However, this made me think more about other ways to find something that may not be clear right away. In the dataset I chose I wasn't able to find the license initially, but found other sources it linked to which revealed connections to a license through provenance. This made me realize that if there's ever a dataset that seem reliable, it may be worth investigating further even if a couple roadblocks make it seem impossible.
