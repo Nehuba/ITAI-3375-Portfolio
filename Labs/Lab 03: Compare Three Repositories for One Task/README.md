@@ -1,1 +1,5 @@
-
+# Lab 03: Compare Three Repositories for One Task
+### Description:
+In this Lab I had to produce a written recommendation that compared three different repositories for a single defined task. I was required to run a five check evaluation on each of the repositories (License, Provenance, Quality, Coverage, Maintenance) to weigh their pros and cons, and write a risk assessment on what each one lacks. Then I had to choose one of the repositories and justify why it was better for the task than the others.
+### Reflection:
+I made the mistake of trying to go with something in the autonomous driving industry again in this lab, which dealt with a lot of complex data even I couldn't fully understand. While I got a good understanding of what the assignment was asking, I felt less confident about the answers I was giving especially in terms of coverage as there were too many data types I couldn't read. If I could go back on this assignment, I'd tailor it much more towards commerce and churn like I did in future assignments.
