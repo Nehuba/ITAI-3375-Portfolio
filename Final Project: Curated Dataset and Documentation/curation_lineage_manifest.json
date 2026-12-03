@@ -1,0 +1,82 @@
+{
+  "pipeline_run_utc": "2026-12-03T02:29:56.506913+00:00",
+  "source_sha256": "21a2677890fc5d1c1be4cd1b3113c2c22cd2f2cd3518240f489190857b2bf4db",
+  "initial_rows": 50000,
+  "initial_columns": 49,
+  "missing_value_audit_before": {
+    "subscription_type": 13142,
+    "prevention_method": 36874,
+    "social_media_engagement": 15004
+  },
+  "processing_steps": [
+    {
+      "step": "Deduplication",
+      "rows_before": 50000,
+      "rows_after": 31644,
+      "rows_removed": 18356,
+      "details": "Removed duplicate customer_id records."
+    },
+    {
+      "step": "Missing Data Filter",
+      "rows_before": 31644,
+      "rows_after": 23309,
+      "rows_removed": 8335,
+      "details": "Removed rows missing values in: ['customer_id', 'churn_flag', 'customer_segment', 'subscription_type', 'returns_count', 'support_tickets', 'days_since_last_purchase', 'satisfaction_score', 'customer_lifetime_value_usd', 'num_purchases']"
+    },
+    {
+      "step": "Domain Validity & Zero-Purchase Filter",
+      "rows_before": 23309,
+      "rows_after": 22803,
+      "rows_removed": 506,
+      "details": "Removed negative values and accounts with 0 purchases."
+    },
+    {
+      "step": "Remove Already-Churned Accounts",
+      "rows_before": 22803,
+      "rows_after": 13929,
+      "rows_removed": 8874,
+      "details": "Removed churn_flag == 1 so the dataset only contains active customers eligible for retention intervention."
+    },
+    {
+      "step": "Remove Low-Risk / Healthy Customers",
+      "rows_before": 13929,
+      "rows_after": 13912,
+      "rows_removed": 17,
+      "details": "Removed active customers with recent purchases (<=30d), 0 returns, <2 tickets, and high satisfaction (>3) so teams only review actionable accounts."
+    }
+  ],
+  "top_historical_churn_reasons": {
+    "Poor Customer Service": "3743 (18.1%)",
+    "Better Price Elsewhere": "2277 (11.0%)",
+    "Poor Product Quality": "2197 (10.6%)",
+    "Shipping Issues": "2137 (10.3%)",
+    "Found Alternative": "2110 (10.2%)"
+  },
+  "final_summary": {
+    "output_file": "retention_triage_action_list.csv",
+    "final_rows": 13912,
+    "final_columns": 14,
+    "columns_kept": [
+      "lineage_trace_id",
+      "customer_id",
+      "customer_tier",
+      "region_hash_id",
+      "action_priority",
+      "primary_risk_triggers",
+      "customer_lifetime_value_usd",
+      "days_since_last_purchase",
+      "num_purchases",
+      "returns_count",
+      "return_rate_pct",
+      "support_tickets",
+      "total_support_touches",
+      "satisfaction_score"
+    ],
+    "priority_breakdown": {
+      "P1 - Immediate Outreach": 13791,
+      "P3 - Watchlist": 96,
+      "P2 - Monitor / Automated Nudge": 25
+    }
+  },
+  "missing_value_audit_after": {}
+}
